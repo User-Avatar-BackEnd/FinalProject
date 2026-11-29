@@ -1,3 +1,5 @@
+<p align="center"><img src=".github/icon.png" alt="FinalProject icon" width="120"></p>
+
 # FinalProject (User Avatar front end)
 
 React single-page client for the User Avatar app: a Trello-style task board with comments, user profiles and an admin panel. It talks to a hosted REST API (`https://user-avatar-5xjpz.ondigitalocean.app/api/v1/`, set in `src/config/API.js`).
